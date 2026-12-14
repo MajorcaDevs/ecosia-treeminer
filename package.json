@@ -13,7 +13,7 @@
     "morgan": "^1.12.1",
     "puppeteer": "^25.16.0",
     "random-words": "^1.2.0",
-    "ws": "^7.5.11"
+    "ws": "^7.5.14"
   },
   "optionalDependencies": {
     "bufferutil": "^4.0.1",
